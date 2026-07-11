@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sống Chung Với Lũ - Kinh Nghiệm Lịch Sử Hội An (Trước 1975)</title>
+    <meta name="description"
+        content="Khám phá các kinh nghiệm dân gian, kỹ năng sinh hoạt độc đáo và tinh thần đùm bọc vượt qua bão lũ của người dân phố cổ Hội An trước năm 1975.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-theme">
+    <!-- Background Waves & Particles -->
+    <div class="water-bg">
+        <div class="wave wave1"></div>
+        <div class="wave wave2"></div>
+        <div class="wave wave3"></div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-highlight">Hội An</span> 1975
+            </a>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Đổi chế độ sáng tối">
+                    <!-- Sun Icon -->
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <!-- Moon Icon -->
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <a href="#quiz-section" class="cta-nav-btn">Trắc nghiệm sinh tồn</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <canvas id="rain-canvas"></canvas>
+        <div class="container hero-container">
+            <div class="hero-tag animate-fade-in">Ký ức & Tri thức Dân gian</div>
+            <h1 class="hero-title animate-slide-up">SỐNG CHUNG VỚI LŨ</h1>
+            <p class="hero-subtitle animate-slide-up">Kinh nghiệm thích ứng thiên tai độc đáo của người dân phố cổ Hội
+                An trước năm 1975</p>
+            <div class="hero-meta animate-fade-in">
+                <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg> Phố cổ Hội An, Quảng Nam</span>
+                <span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg> Tư liệu trước 1975</span>
+            </div>
+            <div class="scroll-indicator">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <p>Cuộn xuống khám phá</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation Stepper / Menu -->
+    <nav class="sticky-nav">
+        <div class="container sticky-nav-container">
+            <a href="#signs" class="nav-item active">1. Nhận biết</a>
+            <a href="#prep" class="nav-item">2. Chuẩn bị</a>
+            <a href="#living" class="nav-item">3. Sống chung</a>
+            <a href="#clean" class="nav-item">4. Dọn lụt</a>
+            <a href="#spirit" class="nav-item">5. Tinh thần</a>
+            <a href="#memories" class="nav-item">6. Ký ức</a>
+        </div>
+    </nav>
+
+    <!-- Section 1: Natural Signs -->
+    <section id="signs" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-num">01</span>
+                <h2>Dấu hiệu Tự nhiên nhận biết Lụt</h2>
+                <div class="decorator-line"></div>
+                <p>Kinh nghiệm truyền miệng qua nhiều thế hệ giúp người Hội An xưa chuẩn bị đón lũ trước khi nước sông
+                    Thu Bồn tràn bờ.</p>
+            </div>
+
+            <div class="grid grid-3">
+                <!-- Card 1 -->
+                <div class="card glass-card card-hover-effect">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Dự đoán qua Móng (Cầu vồng)</h3>
+                    <p class="quote">"Mống dài thì lụt, mống cụt thì mưa"</p>
+                    <p class="desc">Kinh nghiệm quan sát vị trí và chiều dài của cầu vồng xuất hiện ở phía chân trời để
+                        phán đoán lượng mưa và nguy cơ lụt lội.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="card glass-card card-hover-effect">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Mây hình Mụt Măng</h3>
+                    <p class="quote">Mây mọc dựng đứng như măng tre</p>
+                    <p class="desc">Quan sát các cột mây tích điện phát triển thẳng đứng ở phía thượng nguồn. Măng nhỏ
+                        báo hiệu lụt nhẹ; măng cao, dày đặc cảnh báo lụt to.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="card glass-card card-hover-effect">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M12 16v-4M12 8h.01" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Kiến dời tổ, tha trứng</h3>
+                    <p class="quote">Kiến bò lên cao, mang theo kén trắng</p>
+                    <p class="desc">Nhờ sự nhạy bén sinh học đặc biệt, khi độ ẩm tăng cao và mặt đất chuẩn bị ngập nước,
+                        loài kiến sẽ đồng loạt di cư lên mái nhà, thân cây.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="card glass-card card-hover-effect">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M4.5 16.5c-1.5 1.26-2.5 3.19-2.5 5.5h20c0-2.31-1-4.24-2.5-5.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Chuồn chuồn bay thấp</h3>
+                    <p class="quote">"Chuồn chuồn bay thấp thì mưa..."</p>
+                    <p class="desc">Khi áp suất khí quyển giảm mạnh trước cơn bão/lũ, cánh chuồn chuồn nặng trĩu hơi
+                        nước buộc chúng phải bay là là sát mặt đất.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="card glass-card card-hover-effect">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M2 12h20M2 17h20M2 7h20" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Nước sông đục & Bèo củi trôi</h3>
+                    <p class="quote">Nước sông Thu Bồn chuyển màu đỏ ngầu</p>
+                    <p class="desc">Khi nước nguồn dâng nhanh, dòng nước chuyển sang màu đục ngầu phù sa, mang theo
+                        nhiều bèo và củi mục trôi băng băng về phía cửa biển.</p>
+                </div>
+                <!-- Card 6 -->
+                <div class="card glass-card card-hover-effect">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Ngư dân ngưng ra khơi</h3>
+                    <p class="quote">"Gió chướng nổi rồi!"</p>
+                    <p class="desc">Kinh nghiệm của những người đi biển kỳ cựu. Khi cảm nhận gió mùa Đông Bắc (gió
+                        chướng) thổi mạnh kết hợp triều cường, họ lập tức neo tàu, không ra khơi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Preparation -->
+    <section id="prep" class="section alt-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-num">02</span>
+                <h2>Chuẩn bị Trước khi Nước về</h2>
+                <div class="decorator-line"></div>
+                <p>Sự chủ động là yếu tố cốt lõi giúp người dân Hội An bảo vệ tính mạng và tài sản trong nhiều tháng
+                    ngập lụt liên tiếp.</p>
+            </div>
+
+            <div class="grid grid-2">
+                <!-- Checklist Area -->
+                <div class="checklist-container glass-card">
+                    <div class="checklist-header">
+                        <h3>Bảng Kiểm Chuẩn Bị Hành Trang</h3>
+                        <p>Thử hoàn thành danh mục chuẩn bị lũ lịch sử dưới đây:</p>
+                    </div>
+                    <div class="checklist-items">
+                        <div class="checklist-item">
+                            <input type="checkbox" id="prep-1" data-weight="25">
+                            <label for="prep-1">
+                                <span class="custom-checkbox"></span>
+                                <strong>Trữ lương thực & nước uống:</strong> Đong gạo, mắm, muối, cá khô, nước ngọt vào
+                                chum vại lớn đậy kín.
+                            </label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="prep-2" data-weight="20">
+                            <label for="prep-2">
+                                <span class="custom-checkbox"></span>
+                                <strong>Kê dọn đồ đạc:</strong> Di dời tài sản lên gác lửng, dùng bộ ngựa gỗ kê cao để
+                                tránh ướt.
+                            </label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="prep-3" data-weight="20">
+                            <label for="prep-3">
+                                <span class="custom-checkbox"></span>
+                                <strong>Nhiên liệu & ánh sáng:</strong> Tích trữ dầu hỏa, đèn dầu, bếp củi và củi khô
+                                trên gác.
+                            </label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="prep-4" data-weight="15">
+                            <label for="prep-4">
+                                <span class="custom-checkbox"></span>
+                                <strong>Phương tiện thoát hiểm:</strong> Chuẩn bị sẵn thúng chai hoặc ghe nhỏ buộc chặt
+                                vào cột nhà.
+                            </label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="prep-5" data-weight="20">
+                            <label for="prep-5">
+                                <span class="custom-checkbox"></span>
+                                <strong>Dây cột tay gia đình:</strong> Chuẩn bị dây thừng mềm để kết nối các thành viên
+                                khi phải di tản lúc nước dữ.
+                            </label>
+                        </div>
+                    </div>
+                    <div class="checklist-progress">
+                        <div class="progress-info">
+                            <span>Mức độ sẵn sàng ứng phó:</span>
+                            <span id="progress-val">0%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div id="progress-bar-fill" class="progress-bar-fill"></div>
+                        </div>
+                        <p id="progress-desc" class="progress-desc">Hãy bắt đầu tích chọn để kiểm tra mức độ chuẩn bị
+                            của bạn!</p>
+                    </div>
+                </div>
+
+                <!-- Explanation Area -->
+                <div class="prep-visual flex-center">
+                    <div class="lantern-box glass-card text-center">
+                        <div class="lantern-animation">
+                            <svg class="lantern" viewBox="0 0 100 120" width="120" height="150">
+                                <path d="M30,30 L70,30 L80,70 L20,70 Z" fill="rgba(244, 162, 97, 0.8)" stroke="#E9C46A"
+                                    stroke-width="3" />
+                                <rect x="40" y="10" width="20" height="20" rx="5" fill="#264653" stroke="#E9C46A"
+                                    stroke-width="2" />
+                                <rect x="35" y="70" width="30" height="10" rx="2" fill="#264653" stroke="#E9C46A"
+                                    stroke-width="2" />
+                                <line x1="50" y1="35" x2="50" y2="65" stroke="#FFFFFF" stroke-width="4"
+                                    stroke-linecap="round" />
+                                <circle cx="50" cy="50" r="12" fill="#FFE066" class="glow-effect" />
+                            </svg>
+                        </div>
+                        <h3>Đèn dầu & Chum nước ngọt</h3>
+                        <p>Những vật dụng tuy đơn sơ nhưng là phao cứu sinh của người dân. Trong bóng tối mất điện và
+                            bốn bề là nước lũ đục ngầu pha tạp chất, đèn dầu soi sáng và chum nước ngọt tích trữ đảm bảo
+                            sự sống còn cho cả gia đình trong 3 - 5 ngày bị cô lập hoàn toàn.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Living in the flood -->
+    <section id="living" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-num">03</span>
+                <h2>Sống Chung Với Nước Lụt</h2>
+                <div class="decorator-line"></div>
+                <p>Nước ngập từ một mét đến vài mét là chuyện bình thường. Sự thích ứng nằm ở lối sinh hoạt nhịp nhàng
+                    trên những căn gác lửng.</p>
+            </div>
+
+            <div class="interactive-living-tabs">
+                <div class="tabs-buttons">
+                    <button class="tab-btn active" data-tab="tab-sleep">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M2 20h20M2 14h20M5 14v-4a7 7 0 0 1 14 0v4" />
+                        </svg>
+                        Ăn ngủ trên gác
+                    </button>
+                    <button class="tab-btn" data-tab="tab-toilet">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                        Vệ sinh bao nylon
+                    </button>
+                    <button class="tab-btn" data-tab="tab-comm">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M12 18h.01M8 21h8a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2z" />
+                        </svg>
+                        Gõ xoong nồi liên lạc
+                    </button>
+                    <button class="tab-btn" data-tab="tab-supply">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z" />
+                        </svg>
+                        Nhận hàng cứu tế
+                    </button>
+                </div>
+
+                <div class="tabs-contents">
+                    <div class="tab-content active" id="tab-sleep">
+                        <div class="tab-content-flex">
+                            <div class="tab-text">
+                                <h3>Không gian sinh hoạt trên cao</h3>
+                                <p>Hầu hết các căn nhà cổ Hội An đều được xây dựng với gác lửng (gác đòn dong) rất cao.
+                                    Khi lũ lụt đạt đỉnh, toàn bộ cuộc sống thường nhật di chuyển lên đây. Việc đun nấu
+                                    được thực hiện bằng **bếp lò xô** (loại bếp dầu nhỏ gọn, an toàn) kê trên tấm sắt
+                                    hoặc gạch thẻ để không gây cháy nhà gỗ.</p>
+                            </div>
+                            <div class="tab-img-placeholder"
+                                style="background: linear-gradient(135deg, #1b263b, #0077b6);">
+                                <span class="placeholder-icon">🛏️</span>
+                                <p class="caption">Căn gác lửng - Nơi che chở cuộc sống mùa lụt</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-content" id="tab-toilet">
+                        <div class="tab-content-flex">
+                            <div class="tab-text">
+                                <h3>Giải pháp vệ sinh phòng dịch</h3>
+                                <p>Đây là bài toán khó giải nhất khi nước lụt bao vây. Giải pháp lịch sử của người dân
+                                    Hội An là đi vệ sinh vào bô hoặc sử dụng các lớp bao nylon dày được chuẩn bị sẵn,
+                                    sau đó cột thật chặt và gom lại một góc. Cách này giúp tránh làm ô uế dòng nước lụt
+                                    xung quanh, giảm thiểu dịch tả và các bệnh truyền nhiễm sau khi lũ rút.</p>
+                            </div>
+                            <div class="tab-img-placeholder"
+                                style="background: linear-gradient(135deg, #1d3557, #e63946);">
+                                <span class="placeholder-icon">🛡️</span>
+                                <p class="caption">Giải pháp giữ gìn vệ sinh chung, ngăn ngừa dịch bệnh</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-content" id="tab-comm">
+                        <div class="tab-content-flex">
+                            <div class="tab-text">
+                                <h3>Mạng xã hội bằng xoong nồi</h3>
+                                <p>Trong điều kiện ngắt kết nối hoàn toàn, không có điện thoại hay internet, người Hội
+                                    An phát minh ra hệ thống báo tin độc đáo. Để liên lạc giữa các nhà đối diện hoặc
+                                    cạnh nhau, họ dùng muỗng gõ vào **xoong, chậu, nồi** tạo tiếng vang lớn hoặc mở cửa
+                                    sổ gác gọi nhau thật to để hỏi thăm tình hình, báo động khẩn cấp hoặc xin hỗ trợ nhu
+                                    yếu phẩm.</p>
+                            </div>
+                            <div class="tab-img-placeholder"
+                                style="background: linear-gradient(135deg, #2a9d8f, #e9c46a);">
+                                <span class="placeholder-icon">📢</span>
+                                <p class="caption">Âm thanh gõ xoong nồi truyền thông tin trong xóm lụt</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-content" id="tab-supply">
+                        <div class="tab-content-flex">
+                            <div class="tab-text">
+                                <h3>Nhận tiếp tế từ đường sông, đường không</h3>
+                                <p>Khi lũ kéo dài quá ngày chuẩn bị, các hộ dân sẽ nhận tiếp tế lương thực cứu trợ. Hàng
+                                    hóa được phân phát bằng **ghe của lực lượng công binh** di chuyển luồn lách qua các
+                                    ngõ phố cổ, hoặc trong các đợt lũ đặc biệt lớn, hàng được trực thăng thả xuống trực
+                                    tiếp trên các mái nhà cao và người dân trèo ra thu gom.</p>
+                            </div>
+                            <div class="tab-img-placeholder"
+                                style="background: linear-gradient(135deg, #457b9d, #1d3557);">
+                                <span class="placeholder-icon">🚁</span>
+                                <p class="caption">Các hoạt động cứu trợ bền bỉ trong mưa lũ</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Cleaning Up -->
+    <section id="clean" class="section alt-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-num">04</span>
+                <h2>Dọn Lụt Khi Nước Rút</h2>
+                <div class="decorator-line"></div>
+                <p>Nước lũ rút đi để lại hàng tấn bùn non trơn trượt. Bí quyết dọn dẹp nằm ở sự chạy đua với thời gian
+                    và sử dụng nguồn nước thông minh.</p>
+            </div>
+
+            <div class="clean-interactive-container glass-card">
+                <div class="clean-steps">
+                    <div class="clean-step-card active" data-step="1">
+                        <span class="step-badge">Bước 1</span>
+                        <h4>Thức canh nước rút ban đêm</h4>
+                        <p>Nước lụt Hội An thường rút nhanh vào ban đêm. Cả nhà phải thay phiên nhau thức trực, canh
+                            chừng mép nước rụt xuống để bắt tay vào dọn dẹp ngay.</p>
+                    </div>
+                    <div class="clean-step-card" data-step="2">
+                        <span class="step-badge">Bước 2</span>
+                        <h4>Cào bùn non & Dội nước bạc</h4>
+                        <p>Dùng "trang" (cụm cào gỗ phẳng) cào bùn non từ trên tường xuống. Tranh thủ lúc bùn còn ướt
+                            nhão, dùng chính nước lụt đục (nước bạc) còn lại để dội tường cho trôi bùn.</p>
+                    </div>
+                    <div class="clean-step-card" data-step="3">
+                        <span class="step-badge">Bước 3</span>
+                        <h4>Quy tắc "Nước rút tới đâu dọn tới đó"</h4>
+                        <p>Dọn dẹp cuốn chiếu từ tầng gác xuống tầng trệt. Nước hạ xuống một bậc là quét dọn, cào bùn
+                            sạch bậc đó để tránh bùn bám khô cứng vào gỗ/tường nhà cổ rất khó rửa sạch.</p>
+                    </div>
+                    <div class="clean-step-card" data-step="4">
+                        <span class="step-badge">Bước 4</span>
+                        <h4>Tổng vệ sinh xóm giềng</h4>
+                        <p>Sau khi nhà mình sạch sẽ, thanh niên, người dân xóm trên xóm dưới cùng mang dụng cụ ra đường
+                            cái để dọn dẹp vệ sinh chung, rửa sạch bùn đất trên lòng đường.</p>
+                    </div>
+                </div>
+                <div class="clean-visual-display">
+                    <div class="before-after-container">
+                        <div class="visual-box before-wash active">
+                            <div class="dirt-overlay"></div>
+                            <span class="visual-label">Căn nhà bám đầy bùn non sau khi nước lũ rút</span>
+                            <span class="visual-graphic">🏠 Muddy</span>
+                        </div>
+                        <div class="visual-box after-wash">
+                            <span class="visual-label">Căn nhà cổ sạch bong kin kít sau khi được dội rửa khẩn
+                                trương</span>
+                            <span class="visual-graphic">✨ Clean!</span>
+                        </div>
+                    </div>
+                    <div class="visual-controls">
+                        <button id="btn-toggle-wash" class="wash-action-btn">Rửa tường ngay!</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Spirit of Hoi An -->
+    <section id="spirit" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-num">05</span>
+                <h2>Tinh Thần Hội An: Lạc Quan & Đùm Bọc</h2>
+                <div class="decorator-line"></div>
+                <p>Khó khăn không làm phai mờ nụ cười và tình nghĩa xóm giềng. Lũ lụt trở thành một phần quen thuộc của
+                    cuộc sống.</p>
+            </div>
+
+            <div class="spirit-layout">
+                <div class="spirit-quote-box glass-card">
+                    <span class="quote-symbol">“</span>
+                    <blockquote class="spirit-poetry">
+                        Ông tha mà bà không tha<br>
+                        Trời cho cái lụt hai ba tháng Mười.
+                    </blockquote>
+                    <cite>— Câu vè dân gian truyền miệng của người dân Hội An</cite>
+                </div>
+
+                <div class="spirit-features">
+                    <div class="spirit-item">
+                        <div class="spirit-icon">🌻</div>
+                        <div>
+                            <h4>Sự lạc quan của trẻ thơ</h4>
+                            <p>Không có nỗi sợ hãi, trẻ nhỏ xem mùa lụt như một ngày hội lớn. Chúng lội nước, chèo
+                                thúng, vui đùa cả ngày dài trên những con đường ngập nước.</p>
+                        </div>
+                    </div>
+                    <div class="spirit-item">
+                        <div class="spirit-icon">🤝</div>
+                        <div>
+                            <h4>Tình làng nghĩa xóm</h4>
+                            <p>Nhà cao, gác kiên cố rộng cửa đón những gia đình nhà thấp hơn sang trú ẩn. Họ sẻ chia
+                                từng lon gạo, từng bó củi khô và ngụm nước ngọt ấm lòng.</p>
+                        </div>
+                    </div>
+                    <div class="spirit-item">
+                        <div class="spirit-icon">🛶</div>
+                        <div>
+                            <h4>Chuyến đò nghĩa tình</h4>
+                            <p>Nhà ai có ghe, xuồng sẽ tình nguyện làm phương tiện chung, chèo quanh xóm để đưa đón bà
+                                con đi lại khi cần thiết hoặc hỗ trợ chuyển đồ đạc gấp.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Unforgettable Memories -->
+    <section id="memories" class="section alt-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-num">06</span>
+                <h2>Những Ký Ức Khó Quên</h2>
+                <div class="decorator-line"></div>
+                <p>Những ký ức sâu sắc khắc ghi trong tâm trí của những người đã từng đi qua năm tháng lụt lội lịch sử
+                    trước 1975.</p>
+            </div>
+
+            <div class="carousel-container">
+                <div class="carousel-track-container">
+                    <ul class="carousel-track">
+                        <!-- Slide 1 -->
+                        <li class="carousel-slide current-slide">
+                            <div class="memory-card glass-card">
+                                <div class="memory-icon">🏘️</div>
+                                <h3>Mái nhà tranh trôi sông</h3>
+                                <p class="memory-desc">"Hình ảnh những căn nhà tranh vách đất bị dòng nước xiết giật sập
+                                    và cuốn trôi băng băng dọc sông Thu Bồn. Người dân hoảng loạn đứng trên mái nhà vẫy
+                                    tay kêu cứu trực thăng cứu hộ giữa bầu trời xám xịt."</p>
+                            </div>
+                        </li>
+                        <!-- Slide 2 -->
+                        <li class="carousel-slide">
+                            <div class="memory-card glass-card">
+                                <div class="memory-icon">👶</div>
+                                <h3>Sản phụ bơi ghe chạy lụt</h3>
+                                <p class="memory-desc">"Nước lũ lên quá nhanh và nguy hiểm, có những sản phụ mới sinh
+                                    con được vài ngày đã phải ôm chặt đứa trẻ sơ sinh, nằm trên chiếc ghe nhỏ tròng
+                                    trành vượt dòng nước xiết cuồn cuộn để di chuyển tìm nơi khô ráo."</p>
+                            </div>
+                        </li>
+                        <!-- Slide 3 -->
+                        <li class="carousel-slide">
+                            <div class="memory-card glass-card">
+                                <div class="memory-icon">🩺</div>
+                                <h3>Người bác sĩ quên mình</h3>
+                                <p class="memory-desc">"Hình ảnh người thầy thuốc tận tâm, dù chân bị thương băng bó rỉ
+                                    máu vẫn kiên quyết lội dòng nước lụt ngập ngang ngực để đến từng căn gác nhỏ, thăm
+                                    khám và phát thuốc chữa bệnh cho người dân đau yếu."</p>
+                            </div>
+                        </li>
+                        <!-- Slide 4 -->
+                        <li class="carousel-slide">
+                            <div class="memory-card glass-card">
+                                <div class="memory-icon">🐷</div>
+                                <h3>Chú heo trôi trước Chùa Cầu</h3>
+                                <p class="memory-desc">"Một ký ức vừa thương vừa buồn cười khi một chú heo béo tròn của
+                                    nhà ai bị nước cuốn trôi phăng phăng ngay trước mặt Chùa Cầu. Cả xóm đứng trên gác
+                                    nhìn theo tiễn biệt, câu chuyện trở thành giai thoại vui nhớ mãi."</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="carousel-nav">
+                    <button class="carousel-btn prev-btn" aria-label="Slide trước">&larr;</button>
+                    <div class="carousel-dots">
+                        <button class="carousel-dot current-dot"></button>
+                        <button class="carousel-dot"></button>
+                        <button class="carousel-dot"></button>
+                        <button class="carousel-dot"></button>
+                    </div>
+                    <button class="carousel-btn next-btn" aria-label="Slide sau">&rarr;</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Game Section -->
+    <section id="quiz-section" class="section final-quiz">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-num">✓</span>
+                <h2>Trắc Nghiệm Sinh Tồn Mùa Lũ</h2>
+                <div class="decorator-line"></div>
+                <p>Kiểm tra xem bạn đã nắm vững các kinh nghiệm sinh hoạt chống lũ của người Hội An xưa chưa nhé!</p>
+            </div>
+
+            <div class="quiz-container glass-card">
+                <div id="quiz-intro">
+                    <h3>Bạn có thể sống sót qua trận lũ lịch sử?</h3>
+                    <p>Hãy tham gia thử thách trắc nghiệm gồm 4 câu hỏi thực tế dựa trên kinh nghiệm dân gian trước năm
+                        1975.</p>
+                    <button id="start-quiz-btn" class="quiz-primary-btn">Bắt đầu thử thách</button>
+                </div>
+
+                <div id="quiz-game" class="hide">
+                    <div class="quiz-progress-bar">
+                        <div id="quiz-progress-fill" style="width: 25%"></div>
+                    </div>
+                    <div class="quiz-question-num">Câu hỏi <span id="q-num">1</span>/4</div>
+                    <h3 id="q-text" class="quiz-question-title">Nội dung câu hỏi</h3>
+                    <div id="quiz-options" class="quiz-options-list">
+                        <!-- Options generated dynamically -->
+                    </div>
+                    <div class="quiz-feedback-box hide" id="quiz-feedback">
+                        <p id="feedback-text">Phản hồi đáp án</p>
+                        <button id="next-question-btn" class="quiz-primary-btn">Tiếp theo</button>
+                    </div>
+                </div>
+
+                <div id="quiz-results" class="hide text-center">
+                    <div class="result-badge" id="result-badge-icon">🎖️</div>
+                    <h3 id="result-title">Kết quả của bạn</h3>
+                    <p id="result-desc">Mô tả chi tiết kỹ năng của bạn.</p>
+                    <div class="result-score">Điểm số: <span id="final-score">0</span>/100</div>
+                    <button id="restart-quiz-btn" class="quiz-outline-btn">Thử lại</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <h3>Sống Chung Với Lũ</h3>
+                <p>Website giáo dục và bảo tồn văn hóa, trực quan hóa tri thức dân gian thích ứng với thiên tai của
+                    người dân Hội An trước năm 1975.</p>
+            </div>
+            <div class="footer-sources">
+                <h4>Nguồn Tư Liệu</h4>
+                <p>Phòng Nghiên cứu khoa học - Trung tâm Bảo tồn Di sản Văn hoá Thế giới.</p>
+                <p>Thông tin thu thập đóng góp bởi cộng đồng dân cư địa phương: Trần Thị Diệu Phương, Trần Thanh Bình,
+                    Phùng Tấn Đông, Thái Cẩm Hồng, Nguyễn Hữu Ngại cùng các hộ dân khác.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; 2026 Bản đồ Ký ức Hội An. Thực hiện với lòng kính trọng đối với tinh thần kiên cường của người
+                    xưa.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top-btn" aria-label="Lên đầu trang">▲</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
